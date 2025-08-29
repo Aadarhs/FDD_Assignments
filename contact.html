@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SEWA | Student Wellness Alliance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="media/sewa.png">
+    <style>
+         .nav-logo{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-text1{
+            color: white;
+            font-size: large;
+            padding-top: 15px;
+        }
+            
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="media/sewa.png" alt="sewa" width="80px">
+                    <h3 class="logo-text1">SEWA</h3> 
+                </div>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="events.html" class="nav-link">Events</a>
+                    <a href="resources.html" class="nav-link">Resources</a>
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                    <a href="health.html" class="nav-link">Campus Health</a>
+                    <a href="appointment.html" class="nav-link">Appointment</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </div>
+                <div class="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Get in touch with the SEWA team</p>
+            </div>
+        </section>
+
+        <section class="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Get in Touch</h2>
+                        <p>We'd love to hear from you! Whether you have questions about our programs, want to get involved, or need support, we're here to help.</p>
+
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="contact-icon">📧</div>
+                                <div class="contact-details">
+                                    <h3>Email</h3>
+                                    <p>sewa@techspire.edu.np</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="contact-icon">📞</div>
+                                <div class="contact-details">
+                                    <h3>Phone</h3>
+                                    <p>(+977 9765819378)-SEWA</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="contact-icon">📍</div>
+                                <div class="contact-details">
+                                    <h3>Office Location</h3>
+                                    <p>Student Union Building<br>Sagarmatha<br>Techspire College</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="contact-icon">🕒</div>
+                                <div class="contact-details">
+                                    <h3>Office Hours</h3>
+                                    <p>Sunday- Friday<br>10:00 AM - 4:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-media">
+                            <h3>Follow Us</h3>
+                            <div class="social-links">
+                                <a href="https://www.instagram.com/techspire_college" class="social-link">Instagram</a>
+                                <a href="https://www.facebook.com/techspirecollege" class="social-link">Facebook</a>
+                                <a href="https://www.linkedin.com/school/techspirecps/" class="social-link">LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form">
+                        <h2>Send us a Message</h2>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactEmail">Email *</label>
+                                <input type="email" id="contactEmail" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="events">Event Information</option>
+                                    <option value="volunteer">Volunteer Opportunities</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="partnership">Partnership Opportunity</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="Tell us how we can help you..."></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <label for="newsletter">Subscribe to our newsletter for wellness tips and event updates</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+
+                        <div id="contactConfirmation" class="confirmation-message" style="display: none;">
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for contacting SEWA. We'll get back to you within 24-48 hours.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="additional-info">
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <h3>Join Our Team</h3>
+                            <p>Interested in becoming a SEWA volunteer or team member? We're always looking for passionate students to help promote wellness on campus.</p>
+                            <a href="#" class="btn btn-secondary">Learn More</a>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>Emergency Resources</h3>
+                            <p>If you're experiencing a mental health crisis or emergency, please contact:</p>
+                            <ul>
+                                <li>College Security: 977+ 9854697562</li>
+                                <li>Toll Free no: 166001123456</li>
+                                <li>Emergency Services: 105</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>Feedback & Suggestions</h3>
+                            <p>Your input helps us improve our services and programs. We welcome all feedback, suggestions, and ideas for new wellness initiatives.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+  <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <h3>SEWA</h3>
+                        <p class="footer-tagline">Student Wellness Alliance</p>
+                    </div>
+                    <p class="footer-description">Empowering Techspire College students to live healthier, happier lives through community support and accessible wellness resources.</p>
+                    <div class="footer-contact">
+                        <p>📧 info@sewa.techspire.edu.np</p>
+                        <p>📞 +977 9765819378</p>
+                        <p>📍 Sagarmatha, Block B, Techspire College</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="about.html">About SEWA</a></li>
+                            <li><a href="events.html">Upcoming Events</a></li>
+                            <li><a href="gallery.html">Photo Gallery</a></li>
+                            <li><a href="resources.html">Wellness Resources</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="health.html">Campus Health Center</a></li>
+                            <li><a href="appointment.html">Book Appointment</a></li>
+                            <li><a href="contact.html">Get Support</a></li>
+                            <li><a href="login.html">Member Login</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="https://www.instagram.com/techspire_college" aria-label="Follow us on Instagram">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/techspirecollege" aria-label="Like us on Facebook">Facebook</a></li>
+                            <li><a href="https://www.linkedin.com/school/techspirecps/" aria-label="Connect on LinkedIn">LinkedIn</a></li>
+                            <li><a href="signup.html">Join SEWA</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+
+                <div class="footer-institutions">
+                    <div class="institution-logos">
+                        <div class="logo-item">
+                            <a href="https://techspire.edu.np/"><img src="media/techspire.png" alt="Techspire College Logo" class="institution-logo"></a>
+                            <span class="logo-text">Techspire College</span>
+                        </div>
+                        <div class="logo-item">
+                            <a href="https://www.apu.edu.my/"><img src="media/APU.png" alt="APU University Logo" class="institution-logo"></a>
+                            <span class="logo-text">APU University</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Student Wellness Alliance • Techspire College • <a href="#privacy">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

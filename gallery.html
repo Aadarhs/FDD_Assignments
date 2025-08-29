@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - SEWA | Student Wellness Alliance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="media/sewa.png">
+    <style> .nav-logo{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-text1{
+            color: white;
+            font-size: large;
+            padding-top: 15px;
+        }</style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                  <img src="media/sewa.png" alt="sewa" width="80px">
+                    <h3 class="logo-text1">SEWA</h3> 
+                </div>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="events.html" class="nav-link">Events</a>
+                    <a href="resources.html" class="nav-link">Resources</a>
+                    <a href="gallery.html" class="nav-link active">Gallery</a>
+                    <a href="health.html" class="nav-link">Campus Health</a>
+                    <a href="appointment.html" class="nav-link">Appointment</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Event Gallery</h1>
+                <p>Photos from our past wellness events and activities</p>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <div class="container">
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-image="media/yoga.jpeg">
+                        <img src="media/yoga.jpeg" alt="Group yoga session on campus lawn">
+                        <div class="gallery-overlay">
+                            <h3>Morning Yoga Sessions</h3>
+                            <p>Weekly outdoor yoga classes</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="media/Healthy_cooking.jpeg">
+                        <img src="media/Healthy_cooking.jpeg" alt="Students cooking together in healthy cooking class">
+                        <div class="gallery-overlay">
+                            <h3>Healthy Cooking Workshop</h3>
+                            <p>Learning to prepare nutritious meals</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="media/mental_health.jpg">
+                        <img src="media/mental_health.jpg" alt="Mental health awareness event">
+                        <div class="gallery-overlay">
+                            <h3>Mental Health Awareness Week</h3>
+                            <p>Campus-wide wellness initiative</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="Media/campus_walking.jpeg">
+                        <img src="media/campus_walking.jpeg" alt="Campus walking group">
+                        <div class="gallery-overlay">
+                            <h3>Campus Walking Group</h3>
+                            <p>Weekly community walks</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="media/mediate.jpeg">
+                        <img src="media/mediate.jpeg" alt="Meditation and mindfulness session">
+                        <div class="gallery-overlay">
+                            <h3>Mindfulness Sessions</h3>
+                            <p>Stress reduction through meditation</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="media/health_fair.jpeg">
+                        <img src="media/health_fair.jpeg" alt="Campus health fair">
+                        <div class="gallery-overlay">
+                            <h3>Annual Health Fair</h3>
+                            <p>Connecting students with health resources</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="media/Fitness.png">
+                        <img src="media/Fitness.png" alt="Fitness class in recreation center">
+                        <div class="gallery-overlay">
+                            <h3>Fitness Classes</h3>
+                            <p>Group workouts for all levels</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="media/nutrition.png">
+                        <img src="media/nutrition.png" alt="Nutrition workshop">
+                        <div class="gallery-overlay">
+                            <h3>Nutrition Workshop</h3>
+                            <p>Learning about healthy eating habits</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="media/community.png">
+                        <img src="media/community.png" alt="Community wellness volunteer event">
+                        <div class="gallery-overlay">
+                            <h3>Community Outreach</h3>
+                            <p>Volunteering at local wellness events</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div id="lightbox" class="lightbox">
+            <div class="lightbox-content">
+                <span class="lightbox-close">&times;</span>
+                <img id="lightbox-image" src="/placeholder.svg" alt="">
+                <div id="lightbox-caption"></div>
+            </div>
+        </div>
+    </main>
+
+ <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <h3>SEWA</h3>
+                        <p class="footer-tagline">Student Wellness Alliance</p>
+                    </div>
+                    <p class="footer-description">Empowering Techspire College students to live healthier, happier lives through community support and accessible wellness resources.</p>
+                    <div class="footer-contact">
+                        <p>📧 info@sewa.techspire.edu.np</p>
+                        <p>📞 +977 9765819378</p>
+                        <p>📍 Sagarmatha, Block B, Techspire College</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="about.html">About SEWA</a></li>
+                            <li><a href="events.html">Upcoming Events</a></li>
+                            <li><a href="gallery.html">Photo Gallery</a></li>
+                            <li><a href="resources.html">Wellness Resources</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="health.html">Campus Health Center</a></li>
+                            <li><a href="appointment.html">Book Appointment</a></li>
+                            <li><a href="contact.html">Get Support</a></li>
+                            <li><a href="login.html">Member Login</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="https://www.instagram.com/techspire_college" aria-label="Follow us on Instagram">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/techspirecollege" aria-label="Like us on Facebook">Facebook</a></li>
+                            <li><a href="https://www.linkedin.com/school/techspirecps/" aria-label="Connect on LinkedIn">LinkedIn</a></li>
+                            <li><a href="signup.html">Join SEWA</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+
+                <div class="footer-institutions">
+                    <div class="institution-logos">
+                        <div class="logo-item">
+                            <a href="https://techspire.edu.np/"><img src="media/techspire.png" alt="Techspire College Logo" class="institution-logo"></a>
+                            <span class="logo-text">Techspire College</span>
+                        </div>
+                        <div class="logo-item">
+                            <a href="https://www.apu.edu.my/"><img src="media/APU.png" alt="APU University Logo" class="institution-logo"></a>
+                            <span class="logo-text">APU University</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Student Wellness Alliance • Techspire College • <a href="#privacy">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

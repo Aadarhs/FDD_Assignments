@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - SEWA | Student Wellness Alliance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="media/sewa.png">
+    <style> .nav-logo{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-text1{
+            color: white;
+            font-size: large;
+            padding-top: 15px;
+        }
+            </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="media/sewa.png" alt="sewa" width="80px">
+                    <h3 class="logo-text1">SEWA</h3> 
+                </div>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="events.html" class="nav-link">Events</a>
+                    <a href="resources.html" class="nav-link">Resources</a>
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                    <a href="health.html" class="nav-link">Campus Health</a>
+                    <a href="appointment.html" class="nav-link active">Appointment</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Book an Appointment</h1>
+                <p>Schedule your visit with our healthcare professionals</p>
+            </div>
+        </section>
+
+        <section class="appointment-form">
+            <div class="container">
+                <div class="form-container">
+                    <form id="appointmentForm" class="appointment-form-content">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Techspire Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <small>Must use your @techspire.edu email address</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentId">Student ID *</label>
+                            <input type="text" id="studentId" name="studentId" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="appointmentType">Appointment Type *</label>
+                            <select id="appointmentType" name="appointmentType" required>
+                                <option value="">Select appointment type</option>
+                                <option value="general">General Consultation</option>
+                                <option value="mental-health">Mental Health Counseling</option>
+                                <option value="urgent">Urgent Care</option>
+                                <option value="physical">Physical Exam</option>
+                                <option value="immunization">Immunization</option>
+                                <option value="follow-up">Follow-up Visit</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preferredDate">Preferred Date *</label>
+                            <input type="date" id="preferredDate" name="preferredDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preferredTime">Preferred Time *</label>
+                            <select id="preferredTime" name="preferredTime" required>
+                                <option value="">Select preferred time</option>
+                                <option value="8:00">8:00 AM</option>
+                                <option value="9:00">9:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="13:00">1:00 PM</option>
+                                <option value="14:00">2:00 PM</option>
+                                <option value="15:00">3:00 PM</option>
+                                <option value="16:00">4:00 PM</option>
+                                <option value="17:00">5:00 PM</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="provider">Preferred Healthcare Provider</label>
+                            <select id="provider" name="provider">
+                                <option value="">No preference</option>
+                                <option value="Dr. Dikshya Neupane">Dr. Dikshya Neupane </option>
+                                <option value="Dr. Naresh Kharbuja">Dr. Naresh Kharbuja</option>
+                                <option value="Dr. Vijay Bhushan Dutta">Dr. Vijay Bhushan Dutta</option>
+                                <option value="Dr. Mahesh Dahal">Dr. Mahesh Dahal</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reason">Reason for Visit</label>
+                            <textarea id="reason" name="reason" rows="4" placeholder="Please briefly describe the reason for your appointment (optional)"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="insurance">Insurance Information</label>
+                            <input type="text" id="insurance" name="insurance" placeholder="Insurance provider and policy number (if applicable)">
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="emergency" name="emergency">
+                            <label for="emergency">This is an urgent/emergency situation</label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <label for="consent">I consent to receive appointment reminders via email and text message *</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Book Appointment</button>
+                    </form>
+
+                    <div id="confirmationMessage" class="confirmation-message" style="display: none;">
+                        <div class="confirmation-content">
+                            <h2>Appointment Request Submitted!</h2>
+                            <p>Thank you for your appointment request. Our staff will contact you within 24 hours to confirm your appointment time and provide any additional instructions.</p>
+                            <p><strong>What's Next:</strong></p>
+                            <ul>
+                                <li>You'll receive a confirmation email shortly</li>
+                                <li>Our staff will call to confirm your appointment</li>
+                                <li>Bring your student ID and insurance card to your appointment</li>
+                                <li>Arrive 15 minutes early for check-in</li>
+                            </ul>
+                            <p>If you have any questions or need to make changes, please call us at (555) 123-HEAL.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="appointment-info">
+                    <div class="info-box">
+                        <h3>Before Your Appointment</h3>
+                        <ul>
+                            <li>Bring your student ID</li>
+                            <li>Bring insurance card (if applicable)</li>
+                            <li>List of current medications</li>
+                            <li>Arrive 15 minutes early</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>Cancellation Policy</h3>
+                        <p>Please provide at least 24 hours notice if you need to cancel or reschedule your appointment. This helps us serve other students who may need care.</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>Emergency Care</h3>
+                        <p>If you have a medical emergency, please call 911 or go to the nearest emergency room. Do not use this form for urgent medical situations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+ <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <h3>SEWA</h3>
+                        <p class="footer-tagline">Student Wellness Alliance</p>
+                    </div>
+                    <p class="footer-description">Empowering Techspire College students to live healthier, happier lives through community support and accessible wellness resources.</p>
+                    <div class="footer-contact">
+                        <p>📧 info@sewa.techspire.edu.np</p>
+                        <p>📞 +977 9765819378</p>
+                        <p>📍 Sagarmatha, Block B, Techspire College</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="about.html">About SEWA</a></li>
+                            <li><a href="events.html">Upcoming Events</a></li>
+                            <li><a href="gallery.html">Photo Gallery</a></li>
+                            <li><a href="resources.html">Wellness Resources</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="health.html">Campus Health Center</a></li>
+                            <li><a href="appointment.html">Book Appointment</a></li>
+                            <li><a href="contact.html">Get Support</a></li>
+                            <li><a href="login.html">Member Login</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="https://www.instagram.com/techspire_college" aria-label="Follow us on Instagram">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/techspirecollege" aria-label="Like us on Facebook">Facebook</a></li>
+                            <li><a href="https://www.linkedin.com/school/techspirecps/" aria-label="Connect on LinkedIn">LinkedIn</a></li>
+                            <li><a href="signup.html">Join SEWA</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+
+                <div class="footer-institutions">
+                    <div class="institution-logos">
+                        <div class="logo-item">
+                            <a href="https://techspire.edu.np/"><img src="media/techspire.png" alt="Techspire College Logo" class="institution-logo"></a>
+                            <span class="logo-text">Techspire College</span>
+                        </div>
+                        <div class="logo-item">
+                            <a href="https://www.apu.edu.my/"><img src="media/APU.png" alt="APU University Logo" class="institution-logo"></a>
+                            <span class="logo-text">APU University</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Student Wellness Alliance • Techspire College • <a href="#privacy">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

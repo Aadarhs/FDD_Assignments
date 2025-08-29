@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - SEWA | Student Wellness Alliance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="media/sewa.png">
+</head>
+<body>
+  
+  <header>
+        <nav class="navbar">
+            <div class="nav-container">
+             
+                <div class="nav-logo">
+                    <h1>SEWA</h1>
+                    <span>Student Wellness Alliance</span>
+                </div>
+
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="events.html" class="nav-link">Events</a>
+                    <a href="resources.html" class="nav-link">Resources</a>
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                    <a href="health.html" class="nav-link">Campus Health</a>
+                    <a href="appointment.html" class="nav-link">Appointment</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link">Login</a>
+                    <a href="signup.html" class="nav-link active">Sign Up</a>
+                </div>
+                
+                
+                <div class="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+       
+        <section class="auth-section">
+            <div class="container">
+                <div class="auth-container">
+                    
+                    <div class="auth-header">
+                        <h1>Join SEWA Today!</h1>
+                        <p>Create your account and start your wellness journey with the Techspire College community</p>
+                    </div>
+
+                    <form class="auth-form" id="signupForm">
+                     
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" required 
+                                   placeholder="Enter your full name">
+                            <span class="error-message" id="fullNameError"></span>
+                        </div>
+
+                        
+                        <div class="form-group">
+                            <label for="signupEmail">Email Address</label>
+                            <input type="email" id="signupEmail" name="email" required 
+                                   placeholder="Enter your college email">
+                            <span class="error-message" id="signupEmailError"></span>
+                        </div>
+
+                        
+                        <div class="form-group">
+                            <label for="studentId">Student ID</label>
+                            <input type="text" id="studentId" name="studentId" required 
+                                   placeholder="Enter your student ID">
+                            <span class="error-message" id="studentIdError"></span>
+                        </div>
+
+                        
+                        <div class="form-group">
+                            <label for="signupPassword">Password</label>
+                            <input type="password" id="signupPassword" name="password" required 
+                                   placeholder="Create a strong password">
+                            <span class="error-message" id="signupPasswordError"></span>
+                        </div>
+
+                      
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" required 
+                                   placeholder="Confirm your password">
+                            <span class="error-message" id="confirmPasswordError"></span>
+                        </div>
+
+                        
+                        <div class="form-group">
+                            <label for="yearOfStudy">Year of Study</label>
+                            <select id="yearOfStudy" name="yearOfStudy" required>
+                                <option value="">Select your year</option>
+                                <option value="1st">1st Year</option>
+                                <option value="2nd">2nd Year</option>
+                                <option value="3rd">3rd Year</option>
+                                <option value="4th">4th Year</option>
+                                <option value="graduate">Graduate Student</option>
+                            </select>
+                            <span class="error-message" id="yearOfStudyError"></span>
+                        </div>
+
+                  
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                                <span class="checkmark"></span>
+                                I agree to the <a href="#" target="_blank">Terms of Service</a> and <a href="#" target="_blank">Privacy Policy</a>
+                            </label>
+                            <span class="error-message" id="agreeTermsError"></span>
+                        </div>
+
+               
+                        <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+
+                     
+                        <div class="auth-switch">
+                            <p>Already have an account? <a href="login.html">Sign in here</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+ <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <h3>SEWA</h3>
+                        <p class="footer-tagline">Student Wellness Alliance</p>
+                    </div>
+                    <p class="footer-description">Empowering Techspire College students to live healthier, happier lives through community support and accessible wellness resources.</p>
+                    <div class="footer-contact">
+                        <p>📧 info@sewa.techspire.edu.np</p>
+                        <p>📞 +977 9765819378</p>
+                        <p>📍 Sagarmatha, Block B, Techspire College</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="about.html">About SEWA</a></li>
+                            <li><a href="events.html">Upcoming Events</a></li>
+                            <li><a href="gallery.html">Photo Gallery</a></li>
+                            <li><a href="resources.html">Wellness Resources</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="health.html">Campus Health Center</a></li>
+                            <li><a href="appointment.html">Book Appointment</a></li>
+                            <li><a href="contact.html">Get Support</a></li>
+                            <li><a href="login.html">Member Login</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="https://www.instagram.com/techspire_college" aria-label="Follow us on Instagram">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/techspirecollege" aria-label="Like us on Facebook">Facebook</a></li>
+                            <li><a href="https://www.linkedin.com/school/techspirecps/" aria-label="Connect on LinkedIn">LinkedIn</a></li>
+                            <li><a href="signup.html">Join SEWA</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+
+                <div class="footer-institutions">
+                    <div class="institution-logos">
+                        <div class="logo-item">
+                            <a href="https://techspire.edu.np/"><img src="media/techspire.png" alt="Techspire College Logo" class="institution-logo"></a>
+                            <span class="logo-text">Techspire College</span>
+                        </div>
+                        <div class="logo-item">
+                            <a href="https://www.apu.edu.my/"><img src="media/APU.png" alt="APU University Logo" class="institution-logo"></a>
+                            <span class="logo-text">APU University</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Student Wellness Alliance • Techspire College • <a href="#privacy">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
